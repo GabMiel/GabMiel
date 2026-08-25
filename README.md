@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Gabriel Miel 👋
 
-<!--
-**GabMiel/GabMiel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 4th-year **BSIT student at Quezon City University** interested in software development, mobile application development, and UI/UX design.
 
-Here are some ideas to get you started:
+### 🛠️ Technologies & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Languages:** Kotlin, Java
+* **Mobile Development:** Android Studio, Android
+* **Backend & Database:** Firebase, Cloud Firestore
+* **Version Control:** Git, GitHub
+* **APIs & Mapping:** REST APIs, OpenStreetMap, OSRM
+* **Design:** UI/UX Design, Adobe Photoshop
+
+### 🚀 Featured Project
+
+**BusWatch — A Mobile-Based School Service Tracking App**
+
+An Android-based school transportation tracking application designed to help students, parents, drivers, conductors, and administrators monitor and manage school transportation services.
+
+**Technologies:** Kotlin • Firebase • Cloud Firestore • Firebase Authentication • OpenStreetMap • OSRM
+
+### 📌 Other Projects
+
+* **Promise Keeper** — A personal application for tracking daily promises and progress.
+* **Private Diary** — A personal diary application.
+* **Learn Japanese** — A project focused on Japanese language learning.
+
+### 🎯 Currently
+
+Focused on improving my software development skills, building practical applications, and gaining experience through real-world projects.
