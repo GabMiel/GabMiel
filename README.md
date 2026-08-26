@@ -1,11 +1,11 @@
 # Hi, I'm Gabriel Miel 👋
 
-I'm a 4th-year **BSIT student at Quezon City University** interested in software development, mobile application development, and UI/UX design.
+I'm a 4th-year **BSIT student at Quezon City University** interested in software development and technology. I enjoy learning different tools and technologies, building practical applications, and exploring new areas of development.
 
 ### 🛠️ Technologies & Tools
 
-* **Languages:** Kotlin, Java
-* **Mobile Development:** Android Studio, Android
+* **Languages:** Kotlin, Java, JavaScript
+* **Development:** Android Studio, Android, HTML, CSS
 * **Backend & Database:** Firebase, Cloud Firestore
 * **Version Control:** Git, GitHub
 * **APIs & Mapping:** REST APIs, OpenStreetMap, OSRM
@@ -27,4 +27,4 @@ An Android-based school transportation tracking application designed to help stu
 
 ### 🎯 Currently
 
-Focused on improving my software development skills, building practical applications, and gaining experience through real-world projects.
+Continuously learning and improving my software development skills through personal projects, experimentation, and hands-on development.
